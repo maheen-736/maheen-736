@@ -62,9 +62,11 @@ Frontend-focused — React, Bootstrap, JavaScript
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=maheen-736&theme=date_night&hide_border=false&include_all_commits=false&count_private=true)
+![](https://github-stats-extended.vercel.app/api?username=maheen-736&theme=date_night&hide_border=false&include_all_commits=false&count_private=true)
+
 ![](https://nirzak-streak-stats.vercel.app/?user=maheen-736&theme=date_night&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maheen-736&theme=date_night&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+![](https://github-stats-extended.vercel.app/api/top-langs/?username=maheen-736&theme=date_night&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
 </div>
 
